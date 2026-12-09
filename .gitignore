@@ -1,0 +1,5 @@
+# Materialized shared libraries (scripts/materialize)
+.scad-libs/
+
+# Local development overrides (point a lib at a local checkout)
+scad.local.toml
